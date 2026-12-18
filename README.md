@@ -31,3 +31,9 @@ Click a card (or keys 1–7) to play it, H for a hint, Enter to end the turn.
 - `main.ts` — hands `game/` + `screenshots/` to the grader with a dossier
 
 MIT licensed. Original idea, names and art.
+
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Dungkrawww/best-card-game-20261218-0000/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Dungkrawww/best-card-game-20261218-0000/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-card-game-20261218-0000).
