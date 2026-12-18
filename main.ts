@@ -1,3 +1,8 @@
+// THORN & TIDE — a card duel of the turning seasons (best-card-game-20261218-0000).
+// 48 cards on a four-suit counter wheel, turning weather, five rivals, boon drafts.
+// This entrypoint hands game/ + screenshots/ to the grader and writes the dossier;
+// the game itself lives in game/src/ (cards, state, render, art, audio, main).
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
